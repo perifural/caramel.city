@@ -41,3 +41,9 @@
 [data-md-color-scheme="slate"] .md-nav .md-nav__title[for="__drawer"] .md-logo img {
     content: url("../images/site/logo/logo-dark.png");
 }
+
+/* Color for text selection */
+::selection {
+  background-color: #e2852e;
+  color: #ffffff;
+}
