@@ -27,3 +27,7 @@ title: 首页
 而或许，正是这些看似微不足道的美好，才让这座城市值得被守护。
 
 不需要魔法，亦能成就美好。这就是焦糖城。
+
+<img src=".\images\pages\index\homepage-card.jpg" alt="瑞雪和加拉" style="zoom:12.5%;" />
+<br>
+<span style="font-size: 0.85em; color: #888;"><a href="https://www.mihuashi.com/profiles/2321563" target="_blank" rel="noopener" style="color: #888;">小牙牙牙牙</a> 绘</span>
