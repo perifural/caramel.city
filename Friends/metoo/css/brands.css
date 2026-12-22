@@ -1,0 +1,46 @@
+.button,button {
+	transition:filter 0.2s ease,transform 0.2s ease;
+}
+
+.button:hover,button:hover {
+	filter:brightness(90%);
+	transform:translateY(-1px);
+}
+
+.icon {
+	filter:var(--icon-filter,none);
+}
+
+/* Bilibili */
+.button-bilibili {
+	--button-text:#ffffff;
+	--button-background:#FB7299;
+}
+
+/* Douyin */
+.button-douyin {
+	--button-text:#ffffff;
+	--button-background:#000000;
+	--button-border:1px solid #FFFFFF;
+}
+
+/* QQ */
+.button-qq {
+  --button-text:#000000;
+  --button-background:#FFFFFF;
+  --button-border:1px solid #000000;
+}
+
+/* X */
+.button-x {
+	--button-text:#FFFFFF;
+	--button-background:#000000;
+	--button-border:1px solid #FFFFFF;
+}
+
+
+/* Xiaohongshu */
+.button-xiaohongshu {
+	--button-text:#ffffff;
+	--button-background:#FF2442;
+}
